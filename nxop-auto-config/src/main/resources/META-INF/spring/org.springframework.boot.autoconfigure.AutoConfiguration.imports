@@ -1,0 +1,6 @@
+com.aa.nxop.autoconfiguration.cors.CorsAutoConfiguration
+com.aa.nxop.autoconfiguration.transaction.TransactionAutoConfiguration
+com.aa.nxop.autoconfiguration.kafka.KafkaAutoConfiguration
+com.aa.nxop.autoconfiguration.actuator.ActuatorAutoConfiguration
+com.aa.nxop.autoconfiguration.rest.RestTemplateAutoConfiguration
+com.aa.nxop.autoconfiguration.execution.ExecutionLoggerAutoConfiguration
